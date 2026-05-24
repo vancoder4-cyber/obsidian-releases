@@ -29118,5 +29118,12 @@
     "author": "abdur-nur-porag",
     "description": "This plugin has not been manually reviewed by Obsidian staff. An interactive event and task manager dashboard featuring modern Calendar, List, and Timeline views with live subtask tracking and system reminders.",
     "repo": "abdur-nur-porag/CEvent-Planner"
+  },
+  {
+    "id": "anycontent-vault-importer",
+    "name": "AnyContent Vault Importer",
+    "author": "Coder4",
+    "description": "Paste Douyin / TikTok / WeChat Official Account / YouTube links and have them transcribed / scraped / OCR'd into Markdown notes via a local backend.",
+    "repo": "vancoder4-cyber/anycontent-obsidian-importer"
   }
 ]
